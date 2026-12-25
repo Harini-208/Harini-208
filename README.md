@@ -28,7 +28,7 @@
 
 ### 🔗 Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/harini-sankar-b03721327/)
-- [Portfolio](https://glittering-sherbet-3a9acc.netlify.app/)
+- [Portfolio](https://harini-sankar-portfolio.netlify.app/)
 
 ---
 ⭐ Thanks for visiting my GitHub profile!
